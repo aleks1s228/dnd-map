@@ -5,6 +5,7 @@ import {
   MAP_HEIGHT,
   MAP_WIDTH,
   MAX_ZOOM,
+  MIN_ZOOM,
   TILE_SIZE,
   TILE_URL,
 } from '../../config'
@@ -31,6 +32,7 @@ export function MapLayers() {
     <TileLayer
       url={TILE_URL}
       tileSize={TILE_SIZE}
+      minNativeZoom={MIN_ZOOM}
       maxNativeZoom={MAX_ZOOM}
       bounds={bounds}
       noWrap
